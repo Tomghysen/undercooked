@@ -1,0 +1,14 @@
+P,2,3
+-
+WWWWWW
+W C  W
+WE  EW
+WW  WW
+WA  AW
+WWWWWW
+-
+-
+2,1,E,5,5,B
+2,4,E,10,1,H
+4,1,A,3,10,S,14
+4,4,A,3,10,D,9
